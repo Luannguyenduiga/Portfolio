@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Luan Nguyen</title>
+
+    <!-- CSS FULL RESPONSIVE CHUẨN IPHONE 16 PRO -->
+    <style>
+        :root {
+            --primary_color: #333333;
+            --secondary_color: #ffffff;
+            --light-gray: #f2f2f2;
+        }
+
+        body {
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            font-family: monospace;
+            background: var(--light-gray);
+        }
+
+        /* NAVBAR */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            background: white;
+            padding: 10px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+        }
+        .navbar a {
+            text-decoration: none;
+            color: var(--primary_color);
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: 0.3s;
+            font-size: 16px;
+        }
+        .navbar a:hover,
+        .navbar a.active { background: #ddd; }
+
+        /* TYPING */
+        .typing-container, .typing-container1 {
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .typing-text, .typing-text1, .typing-text2 {
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 2px solid orange;
+            font-size: 22px;
+            width: 0;
+            max-width: 95vw;
+            animation: typing 3s steps(40, end) forwards,
+                       blink 0.7s infinite;
+        }
+        .typing-text2 { animation-delay: 3.2s; }
+
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        @keyframes blink {
+            50% { border-color: transparent; }
+        }
+
+        /* INTRODUCTION */
+        .Introduction {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            gap: 40px;
+        }
+        .Introduction ul { list-style: none; padding: 0; }
+        .Introduction li { font-size: 20px; margin-bottom: 10px; }
+        .my-atropos img {
+            width: 100%; height: auto; border-radius: 10px;
+        }
+
+        /* SKILLS */
+        .Skills {
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .skill-btn {
+            background: white;
+            border: none;
+            border-radius: 10px;
+            padding: 20px;
+            height: 180px;
+            font-size: 18px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .skill-btn:hover {
+            background: var(--primary_color);
+            color: white;
+        }
+
+        /* MARQUEE */
+        .marquee-content span {
+            display: inline-block;
+            font-size: 20px;
+            padding-left: 100%;
+            animation: marquee 10s linear infinite;
+        }
+        @keyframes marquee {
+            from { transform: translateX(0); }
+            to { transform: translateX(-100%); }
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: white;
+        }
+
+        /* ===================== RESPONSIVE CHO IPHONE 16 PRO ===================== */
+        @media (max-width: 768px) {
+            .typing-text, .typing-text1, .typing-text2 { font-size: 18px; }
+
+            .Introduction {
+                flex-direction: column;
+                text-align: center;
+            }
+            .Introduction li { font-size: 18px; }
+
+            .my-atropos { width: 260px; margin: auto; }
+
+            .Skills {
+                grid-template-columns: 1fr;
+            }
+            .skill-btn {
+                height: auto;
+                padding: 25px;
+                font-size: 20px;
+            }
+
+            .navbar a { font-size: 14px; padding: 6px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#Trangchu" class="nav-link">Trang Chủ</a>
+        <a href="#Gioithieu" class="nav-link">Giới Thiệu</a>
+        <a href="#Kynang" class="nav-link">Kỹ Năng</a>
+        <a href="#Lienhe" class="nav-link">Liên Hệ</a>
+    </nav>
+
+    <div class="typing-container" id="Trangchu">
+        <h1 class="typing-text">WELCOME TO PORTFOLIO LUAN NGUYEN</h1>
+    </div>
+
+    <div class="typing-container1">
+        <p class="typing-text1">I'm Luan Nguyen, a passionate web developer with expertise</p>
+        <p class="typing-text2">in creating dynamic and responsive websites!</p>
+    </div>
+
+    <section class="Introduction" id="Gioithieu">
+        <ul>
+            <li><b>Full name:</b> Luan Nguyen</li>
+            <li><b>Birthday:</b> 2006</li>
+            <li><b>Location:</b> Ho Chi Minh City</li>
+            <li><b>Skills:</b> HTML, CSS, JS, Python...</li>
+        </ul>
+
+        <div class="my-atropos">
+            <img src="asset/img/chandung.jpg" alt="Avatar" />
+        </div>
+    </section>
+
+    <section class="Skills" id="Kynang">
+        <button class="skill-btn"><b>HTML</b><p>Xây dựng giao diện</p></button>
+        <button class="skill-btn"><b>CSS</b><p>Thiết kế website</p></button>
+        <button class="skill-btn"><b>JavaScript</b><p>Web động</p></button>
+        <button class="skill-btn"><b>Python</b><p>Lập trình AI</p></button>
+        <button class="skill-btn"><b>SQL</b><p>Quản trị DB</p></button>
+        <button class="skill-btn"><b>Node.js</b><p>Web backend</p></button>
+    </section>
+
+    <div class="marquee-content"><span>Uy tín - Chất lượng - Hợp lý</span></div>
+
+    <footer id="Lienhe">
+        <p>© 2025 Luan Nguyen</p>
+    </footer>
+
+</body>
+</html>
+
