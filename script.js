@@ -1,3 +1,4 @@
+/* Atropos JS Initialization */
 document.addEventListener('DOMContentLoaded', () => {
     Atropos({
         el: '.my-atropos',
@@ -10,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+/*  Chạy đến phần tử tên ID khi nhấp vào liên kết */
     const sections = document.querySelectorAll('section[id], footer[id]');
     const navLinks = document.querySelectorAll('.nav-link');
     const footer = document.querySelector('footer');
