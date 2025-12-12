@@ -15,7 +15,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const sections = document.querySelectorAll('section[id], footer[id]');
     const navLinks = document.querySelectorAll('.nav-link');
     const footer = document.querySelector('footer');
-
+    const header = document.querySelector('nav');
+    // Nếu có các phần tử sections và navLinks thì mới thêm sự kiện cuộn
     if (sections.length > 0 && navLinks.length > 0) {
         window.addEventListener('scroll', () => {
             let current = '';
